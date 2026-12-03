@@ -73,10 +73,19 @@ Tips: (1) air dingin bukan susu; (2) angkat saat tengah masih basah; (3) garam s
 Zero-defect pre-check: 2 variasi ✓, 3 tips ✓, exact amounts ✓, waktu + heat tiap langkah ✓,
 ≤1000 chars — diverifikasi lokal via `python3 main.py` + hitung chars (lihat bawah).
 
-## Local check
-- (diisi setelah run; target: entry.txt valid UTF-8, 1–1000 chars, semua gate terpenuhi)
+## Local check — LOLOS
+- `MAKEFUN_OUTPUT_DIR=/tmp/omelette-out python3 main.py` → exit 0.
+- entry.txt: 995 bytes / 979 chars UTF-8 (gate 1–1000 ✓), mode 0644 ✓.
+- Zero-defect: exact amounts ✓ (3 eggs/150g, 20g butter, 30g Gruyere, 2 tbsp chives);
+  5 langkah berurutan + waktu + heat ✓; 2 variasi ✓ (Smoky, Green); 3 tips ✓.
+- Iterasi panjang: 1312 → 1081 → 1031 → 1010 → 995 bytes (4 edit turn revisi entrypoint).
+- Stdlib only, hormat MAKEFUN_OUTPUT_DIR, open("wb") + chmod 0644, tanpa tempfile/rmSync.
 
 ## Repo
 - Lokal: ~/workspace/makefun/one-pan-omelette-v1
 - GitHub: karmilanerila/one-pan-omelette-v1
-- Commit: (diisi setelah push)
+- Commit: 070672b19d46398a81448326288c24405d31b561 (full 40-char)
+- Push: BLOKIR SEMENTARA — `gh repo create` kena secondary rate limit GitHub
+  ("You have created too many repositories, too quickly", 2 percobaan 22:0x WIB).
+  Commit lokal siap; parent retry `gh repo create` + push + set About saat limit lepas.
+  Jalur fallback bila limit lama: --source (beacon-root) — parent putuskan.
