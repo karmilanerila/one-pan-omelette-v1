@@ -85,7 +85,11 @@ Zero-defect pre-check: 2 variasi ✓, 3 tips ✓, exact amounts ✓, waktu + hea
 - Lokal: ~/workspace/makefun/one-pan-omelette-v1
 - GitHub: karmilanerila/one-pan-omelette-v1
 - Commit: 070672b19d46398a81448326288c24405d31b561 (full 40-char)
-- Push: BLOKIR SEMENTARA — `gh repo create` kena secondary rate limit GitHub
-  ("You have created too many repositories, too quickly", 2 percobaan 22:0x WIB).
-  Commit lokal siap; parent retry `gh repo create` + push + set About saat limit lepas.
-  Jalur fallback bila limit lama: --source (beacon-root) — parent putuskan.
+- Push: OK — origin/main = 2eba22e585d320934c5a368e6a9c6f192f85e0b5 (ls-remote = local HEAD).
+  Rate limit GitHub lepas setelah ~40 menit (3 percobaan gagal, ke-4 berhasil).
+- About: homepage https://make.fun/c/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93
+  + topic makefun — terverifikasi via `gh repo view` (homepageUrl + repositoryTopics).
+- README: 3 badge live (/badge/, bukan /api/badge/) + footer ?ref=h379tqrk ✓.
+- LICENSE: MIT + SPDX-License-Identifier: MIT ✓. Tanpa kit/, comp.json, freshness.json ✓.
+- STOP sebelum bundle/submit — parent re-bundle dari muse.db + submit.
+  Perintah submit parent: --keypair ~/workspace/makefun/makefun-keypair.json + --title.
